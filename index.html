@@ -4,160 +4,229 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GenZ Fashion</title>
-  <link rel="stylesheet" href="style.css" />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Theme Colors -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primaryGreen: "#8FB542",
+            primaryYellow: "#F5B742",
+            darkNavy: "#2C3E50",
+            lightBg: "#F8F6F3",
+            textGray: "#5A5A5A",
+          }
+        }
+      }
+    }
+  </script>
 </head>
-<body>
 
-<header class="header container">
-  <div class="logo">
-    <img src="icons/logo_icon.png" alt="Logo" class="logo-icon" />
-    <span class="brand-name">GenZ</span>
-    <span class="brand-sub">Fashion</span>
-  </div>
+<body class="font-sans bg-lightBg text-darkNavy">
 
-  <nav class="nav">
-    <ul class="nav-list">
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Product</a></li>
-      <li><a href="#">About us</a></li>
-      <li><a href="#">Contact us</a></li>
-    </ul>
-  </nav>
-</header>
-
-<main class="container">
-
-<section class="hero">
-  <div class="hero-content">
-    <h1 class="hero-title">
-      <span class="highlight">BE THE GENZS</span><br/>
-      <span class="main">OF WINTER</span>
-    </h1>
-
-    <p class="hero-description">
-      Lorem Ipsum is simply dummy text of the printing
-      and typesetting industry.
-    </p>
-
-    <button class="btn">
-      <img src="icons/shopping-cart 1.png" class="btn-icon" />
-      BUY NOW
-    </button>
-  </div>
-
-  <div class="hero-image-wrapper">
-    <img src="images/model.png" class="hero-image" />
-  </div>
-</section>
-
-<section class="products">
-  <h2>WOMAN JACKET</h2>
-
-  <div class="product-grid">
-    <div class="card">
-      <img src="images/jacket-1.png" />
-
-      <h3 class="card-title">Yellow Coat Jacket</h3>
-      <p class="card-description">Lorem Ipsum is simply dummy text.</p>
-      <div class="card-footer">
-        <span class="price">$234</span>
-        <button class="btn-sm"> BUY NOW</button>
-      </div>
+  <!-- Header -->
+  <header class="max-w-[1300px] mx-auto px-5 mt-[43px] flex justify-between items-center pb-[22px]">
+    
+    <!-- Logo -->
+    <div class="flex items-center gap-2 text-[22px] font-bold">
+      <img src="icons/logo_icon.png" alt="Logo" class="w-[42px]" />
+      <span class="text-primaryGreen">GenZ</span>
+      <span class="text-darkNavy">Fashion</span>
     </div>
 
-    <div class="card">
-      <img src="images/jacket-2.png" />
-      <h3 class="card-title">Ladies Jacket</h3>
-      <p class="card-description">Lorem Ipsum is simply dummy text.</p>
-      <div class="card-footer">
-        <span class="price">$234</span>
-        <button class="btn-sm"> BUY NOW</button>
+    <!-- Navbar -->
+    <nav>
+      <ul class="flex gap-[25px] font-bold">
+        <li><a href="#" class="hover:text-primaryGreen">Home</a></li>
+        <li><a href="#" class="hover:text-primaryGreen">Product</a></li>
+        <li><a href="#" class="hover:text-primaryGreen">About us</a></li>
+        <li><a href="#" class="hover:text-primaryGreen">Contact us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-[1300px] mx-auto px-5">
+
+    <!-- Hero Section -->
+    <section class="flex justify-between items-center py-[60px]">
+      
+      <!-- Left -->
+      <div class="max-w-[500px]">
+        <h1 class="text-[48px] mb-5 font-bold leading-tight">
+          <span class="text-primaryYellow">BE THE GENZS</span><br />
+          <span class="text-darkNavy">OF WINTER</span>
+        </h1>
+
+        <p class="text-textGray mb-6">
+          Lorem Ipsum is simply dummy text of the printing
+          and typesetting industry.
+        </p>
+
+        <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold flex items-center gap-2">
+          <img src="icons/shopping-cart 1.png" class="h-4" />
+          BUY NOW
+        </button>
       </div>
-    </div>
 
-    <div class="card">
-      <img src="images/jacket-3.png" />
-      <h3 class="card-title">Woman Leather Jacket</h3>
-      <p class="card-description">Lorem Ipsum is simply dummy text.</p>
-      <div class="card-footer">
-        <span class="price">$234</span>
-        <button class="btn-sm"> BUY NOW</button>
+      <!-- Right -->
+      <div class="relative w-[500px] flex justify-start">
+        <img src="images/model.png" class="relative z-10 max-w-[280px]" />
       </div>
-    </div>
-  </div>
-</section>
 
-<section class="products">
-  <h2>MEN JACKET</h2>
+    </section>
 
-  <div class="product-grid">
-    <div class="card">
-      <img src="images/jacket-4.png" />
-      <h3 class="card-title">Snowboard Jacket Mens</h3>
-      <p class="card-description">Lorem Ipsum is simply dummy text.</p>
-      <div class="card-footer">
-        <span class="price">$234</span>
-        <button class="btn-sm">BUY NOW</button>
+    <!-- WOMAN JACKET -->
+    <section class="mt-[80px]">
+      <h2 class="mb-[30px] text-2xl font-bold">WOMAN JACKET</h2>
+
+      <div class="grid grid-cols-3 gap-[30px]">
+        
+        <!-- Card -->
+        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+          <img src="images/jacket-1.png"
+               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-xl font-bold mt-2">Yellow Coat Jacket</h3>
+          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+
+          <div class="flex justify-between items-center mt-3">
+            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+              BUY NOW
+            </button>
+          </div>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+          <img src="images/jacket-2.png"
+               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-xl font-bold mt-2">Ladies Jacket</h3>
+          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+
+          <div class="flex justify-between items-center mt-3">
+            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+              BUY NOW
+            </button>
+          </div>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+          <img src="images/jacket-3.png"
+               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-xl font-bold mt-2">Woman Leather Jacket</h3>
+          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+
+          <div class="flex justify-between items-center mt-3">
+            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+              BUY NOW
+            </button>
+          </div>
+        </div>
+
       </div>
-    </div>
+    </section>
 
-    <div class="card">
-      <img src="images/jacket-5.png" />
-      <h3 class="card-title">Man Leather Jackets</h3>
-      <p class="card-description">Lorem Ipsum is simply dummy text.</p>
-      <div class="card-footer">
-        <span class="price">$234</span>
-        <button class="btn-sm">BUY NOW</button>
+    <!-- MEN JACKET -->
+    <section class="mt-[80px]">
+      <h2 class="mb-[30px] text-2xl font-bold">MEN JACKET</h2>
+
+      <div class="grid grid-cols-3 gap-[30px]">
+        
+        <!-- Card -->
+        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+          <img src="images/jacket-4.png"
+               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-xl font-bold mt-2">Snowboard Jacket Mens</h3>
+          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+
+          <div class="flex justify-between items-center mt-3">
+            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+              BUY NOW
+            </button>
+          </div>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+          <img src="images/jacket-5.png"
+               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-xl font-bold mt-2">Man Leather Jackets</h3>
+          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+
+          <div class="flex justify-between items-center mt-3">
+            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+              BUY NOW
+            </button>
+          </div>
+        </div>
+
+        <!-- Card -->
+        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+          <img src="images/jacket-6.png"
+               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-xl font-bold mt-2">Man Casual Jackets</h3>
+          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+
+          <div class="flex justify-between items-center mt-3">
+            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+              BUY NOW
+            </button>
+          </div>
+        </div>
+
       </div>
-    </div>
+    </section>
 
-    <div class="card">
-      <img src="images/jacket-6.png" />
-      <h3>Man Casual Jackets</h3>
-      <p>Lorem Ipsum is simply dummy text.</p>
-      <div class="card-footer">
-        <span class="price">$234</span>
-        <button class="btn-sm">BUY NOW</button>
+    <!-- Features -->
+    <section class="flex justify-between items-center mt-[70px] gap-[60px] mb-10">
+
+      <!-- Left -->
+      <div class="flex flex-col gap-5">
+        
+        <div class="flex items-center gap-5 bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+          <img src="icons/house.png" class="w-[50px]" />
+          <div>
+            <h4 class="font-bold text-lg">Find the Perfect Fit</h4>
+            <p class="text-textGray">Everybody is different, which is why we offer styles for every body.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-5 bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+          <img src="icons/box.png" class="w-[50px]" />
+          <div>
+            <h4 class="font-bold text-lg">Free Exchanges</h4>
+            <p class="text-textGray">One of the many reasons you can shop with peace of mind.</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-5 bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+          <img src="icons/question.png" class="w-[50px]" />
+          <div>
+            <h4 class="font-bold text-lg">Contact Our Seller</h4>
+            <p class="text-textGray">They are here to help you. That's quite literally what we pay them for.</p>
+          </div>
+        </div>
+
       </div>
-    </div>
-  </div>
-</section>
 
-<section class="features">
-  <div class="features-left">
-
-    <div class="feature-card">
-      <img src="icons/house.png" />
+      <!-- Right -->
       <div>
-        <h4>Find the Perfect Fit</h4>
-        <p>Everybody is different, which is why we offer styles for every body.</p>
+        <img src="images/shopping.png" class="max-w-[500px]" />
       </div>
-    </div>
 
-    <div class="feature-card">
-      <img src="icons/box.png" />
-      <div>
-        <h4>Free Exchanges</h4>
-        <p>One of the many reasons you can shop with peace of mind.</p>
-      </div>
-    </div>
+    </section>
 
-    <div class="feature-card">
-      <img src="icons/question.png" />
-      <div>
-        <h4>Contact Our Seller</h4>
-        <p>They are here to help you. That's quite literally what we pay them for.</p>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="features-right">
-    <img src="images/shopping.png" />
-  </div>
-</section>
-
-</main>
+  </main>
 
 </body>
 </html>
