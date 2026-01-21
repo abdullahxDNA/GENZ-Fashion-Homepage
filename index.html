@@ -5,10 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GenZ Fashion</title>
 
-  <!-- Tailwind CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Custom Theme Colors -->
   <script>
     tailwind.config = {
       theme: {
@@ -19,28 +17,28 @@
             darkNavy: "#2C3E50",
             lightBg: "#F8F6F3",
             textGray: "#5A5A5A",
-          }
-        }
-      }
-    }
+          },
+        },
+      },
+    };
   </script>
 </head>
 
 <body class="font-sans bg-lightBg text-darkNavy">
 
   <!-- Header -->
-  <header class="max-w-[1300px] mx-auto px-5 mt-[43px] flex justify-between items-center pb-[22px]">
+  <header class="max-w-[1300px] mx-auto px-4 sm:px-6 mt-10 flex flex-col md:flex-row md:justify-between md:items-center gap-5 pb-5">
     
     <!-- Logo -->
-    <div class="flex items-center gap-2 text-[22px] font-bold">
-      <img src="icons/logo_icon.png" alt="Logo" class="w-[42px]" />
+    <div class="flex items-center gap-2 text-[22px] font-bold justify-center md:justify-start">
+      <img src="icons/logo_icon.png" alt="Logo" class="w-10 sm:w-[42px]" />
       <span class="text-primaryGreen">GenZ</span>
-      <span class="text-darkNavy">Fashion</span>
+      <span>Fashion</span>
     </div>
 
     <!-- Navbar -->
     <nav>
-      <ul class="flex gap-[25px] font-bold">
+      <ul class="flex flex-wrap justify-center md:justify-end gap-4 sm:gap-6 font-bold text-sm sm:text-base">
         <li><a href="#" class="hover:text-primaryGreen">Home</a></li>
         <li><a href="#" class="hover:text-primaryGreen">Product</a></li>
         <li><a href="#" class="hover:text-primaryGreen">About us</a></li>
@@ -49,82 +47,82 @@
     </nav>
   </header>
 
-  <main class="max-w-[1300px] mx-auto px-5">
+  <main class="max-w-[1300px] mx-auto px-4 sm:px-6">
 
-    <!-- Hero Section -->
-    <section class="flex justify-between items-center py-[60px]">
+    <!-- Hero -->
+    <section class="flex flex-col-reverse lg:flex-row justify-between items-center gap-10 py-10 lg:py-16">
       
       <!-- Left -->
-      <div class="max-w-[500px]">
-        <h1 class="text-[48px] mb-5 font-bold leading-tight">
+      <div class="max-w-[520px] text-center lg:text-left">
+        <h1 class="font-bold leading-tight mb-5 text-3xl sm:text-4xl lg:text-5xl">
           <span class="text-primaryYellow">BE THE GENZS</span><br />
-          <span class="text-darkNavy">OF WINTER</span>
+          <span>OF WINTER</span>
         </h1>
 
-        <p class="text-textGray mb-6">
-          Lorem Ipsum is simply dummy text of the printing
-          and typesetting industry.
+        <p class="text-textGray mb-6 text-sm sm:text-base">
+          Lorem Ipsum is simply dummy text of the printing and typesetting industry.
         </p>
 
-        <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold flex items-center gap-2">
+        <button class="bg-primaryGreen text-white px-5 py-4 rounded-lg font-bold flex items-center gap-2 mx-auto lg:mx-0">
           <img src="icons/shopping-cart 1.png" class="h-4" />
           BUY NOW
         </button>
       </div>
 
       <!-- Right -->
-      <div class="relative w-[500px] flex justify-start">
-        <img src="images/model.png" class="relative z-10 max-w-[280px]" />
+      <div class="relative w-full max-w-[520px] flex justify-center lg:justify-start">
+        <img src="images/model.png" class="relative z-10 w-[200px] sm:w-[300px] lg:w-[400px]" />
       </div>
 
     </section>
 
-    <!-- WOMAN JACKET -->
-    <section class="mt-[80px]">
-      <h2 class="mb-[30px] text-2xl font-bold">WOMAN JACKET</h2>
+    <!-- PRODUCTS SECTION COMPONENT -->
+    <section class="mt-14">
+      <h2 class="mb-7 text-xl sm:text-2xl font-bold text-center md:text-left">
+        WOMAN JACKET
+      </h2>
 
-      <div class="grid grid-cols-3 gap-[30px]">
-        
+      <!-- Responsive Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
         <!-- Card -->
-        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+        <div class="bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
           <img src="images/jacket-1.png"
-               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
-          <h3 class="text-xl font-bold mt-2">Yellow Coat Jacket</h3>
-          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+               class="w-full h-[260px] sm:h-[320px] lg:h-[380px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-lg sm:text-xl font-bold mt-3">Yellow Coat Jacket</h3>
+          <p class="text-textGray text-sm sm:text-base">Lorem Ipsum is simply dummy text.</p>
 
-          <div class="flex justify-between items-center mt-3">
-            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
-            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+          <div class="flex justify-between items-center mt-4">
+            <span class="font-bold text-xl sm:text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-3 rounded-lg font-bold">
               BUY NOW
             </button>
           </div>
         </div>
 
-        <!-- Card -->
-        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+        <div class="bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
           <img src="images/jacket-2.png"
-               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
-          <h3 class="text-xl font-bold mt-2">Ladies Jacket</h3>
-          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+               class="w-full h-[260px] sm:h-[320px] lg:h-[380px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-lg sm:text-xl font-bold mt-3">Ladies Jacket</h3>
+          <p class="text-textGray text-sm sm:text-base">Lorem Ipsum is simply dummy text.</p>
 
-          <div class="flex justify-between items-center mt-3">
-            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
-            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+          <div class="flex justify-between items-center mt-4">
+            <span class="font-bold text-xl sm:text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-3 rounded-lg font-bold">
               BUY NOW
             </button>
           </div>
         </div>
 
-        <!-- Card -->
-        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+        <div class="bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
           <img src="images/jacket-3.png"
-               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
-          <h3 class="text-xl font-bold mt-2">Woman Leather Jacket</h3>
-          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+               class="w-full h-[260px] sm:h-[320px] lg:h-[380px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-lg sm:text-xl font-bold mt-3">Woman Leather Jacket</h3>
+          <p class="text-textGray text-sm sm:text-base">Lorem Ipsum is simply dummy text.</p>
 
-          <div class="flex justify-between items-center mt-3">
-            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
-            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+          <div class="flex justify-between items-center mt-4">
+            <span class="font-bold text-xl sm:text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-3 rounded-lg font-bold">
               BUY NOW
             </button>
           </div>
@@ -134,51 +132,50 @@
     </section>
 
     <!-- MEN JACKET -->
-    <section class="mt-[80px]">
-      <h2 class="mb-[30px] text-2xl font-bold">MEN JACKET</h2>
+    <section class="mt-14">
+      <h2 class="mb-7 text-xl sm:text-2xl font-bold text-center md:text-left">
+        MEN JACKET
+      </h2>
 
-      <div class="grid grid-cols-3 gap-[30px]">
-        
-        <!-- Card -->
-        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
           <img src="images/jacket-4.png"
-               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
-          <h3 class="text-xl font-bold mt-2">Snowboard Jacket Mens</h3>
-          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+               class="w-full h-[260px] sm:h-[320px] lg:h-[380px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-lg sm:text-xl font-bold mt-3">Snowboard Jacket Mens</h3>
+          <p class="text-textGray text-sm sm:text-base">Lorem Ipsum is simply dummy text.</p>
 
-          <div class="flex justify-between items-center mt-3">
-            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
-            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+          <div class="flex justify-between items-center mt-4">
+            <span class="font-bold text-xl sm:text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-3 rounded-lg font-bold">
               BUY NOW
             </button>
           </div>
         </div>
 
-        <!-- Card -->
-        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+        <div class="bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
           <img src="images/jacket-5.png"
-               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
-          <h3 class="text-xl font-bold mt-2">Man Leather Jackets</h3>
-          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+               class="w-full h-[260px] sm:h-[320px] lg:h-[380px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-lg sm:text-xl font-bold mt-3">Man Leather Jackets</h3>
+          <p class="text-textGray text-sm sm:text-base">Lorem Ipsum is simply dummy text.</p>
 
-          <div class="flex justify-between items-center mt-3">
-            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
-            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+          <div class="flex justify-between items-center mt-4">
+            <span class="font-bold text-xl sm:text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-3 rounded-lg font-bold">
               BUY NOW
             </button>
           </div>
         </div>
 
-        <!-- Card -->
-        <div class="bg-white w-[370px] h-[550px] p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
+        <div class="bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
           <img src="images/jacket-6.png"
-               class="w-full h-[400px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
-          <h3 class="text-xl font-bold mt-2">Man Casual Jackets</h3>
-          <p class="text-textGray text-base">Lorem Ipsum is simply dummy text.</p>
+               class="w-full h-[260px] sm:h-[320px] lg:h-[380px] object-contain bg-[#f1f1f1] rounded-2xl p-5" />
+          <h3 class="text-lg sm:text-xl font-bold mt-3">Man Casual Jackets</h3>
+          <p class="text-textGray text-sm sm:text-base">Lorem Ipsum is simply dummy text.</p>
 
-          <div class="flex justify-between items-center mt-3">
-            <span class="font-bold text-2xl text-[#FABE4C]">$234</span>
-            <button class="bg-primaryGreen text-white px-5 py-[15px] rounded-lg font-bold">
+          <div class="flex justify-between items-center mt-4">
+            <span class="font-bold text-xl sm:text-2xl text-[#FABE4C]">$234</span>
+            <button class="bg-primaryGreen text-white px-5 py-3 rounded-lg font-bold">
               BUY NOW
             </button>
           </div>
@@ -188,40 +185,46 @@
     </section>
 
     <!-- Features -->
-    <section class="flex justify-between items-center mt-[70px] gap-[60px] mb-10">
+    <section class="mt-16 mb-10 flex flex-col lg:flex-row items-center gap-10">
 
       <!-- Left -->
-      <div class="flex flex-col gap-5">
-        
+      <div class="flex flex-col gap-5 w-full lg:w-1/2">
+
         <div class="flex items-center gap-5 bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
-          <img src="icons/house.png" class="w-[50px]" />
+          <img src="icons/house.png" class="w-[45px] sm:w-[50px]" />
           <div>
-            <h4 class="font-bold text-lg">Find the Perfect Fit</h4>
-            <p class="text-textGray">Everybody is different, which is why we offer styles for every body.</p>
+            <h4 class="font-bold text-base sm:text-lg">Find the Perfect Fit</h4>
+            <p class="text-textGray text-sm sm:text-base">
+              Everybody is different, which is why we offer styles for every body.
+            </p>
           </div>
         </div>
 
         <div class="flex items-center gap-5 bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
-          <img src="icons/box.png" class="w-[50px]" />
+          <img src="icons/box.png" class="w-[45px] sm:w-[50px]" />
           <div>
-            <h4 class="font-bold text-lg">Free Exchanges</h4>
-            <p class="text-textGray">One of the many reasons you can shop with peace of mind.</p>
+            <h4 class="font-bold text-base sm:text-lg">Free Exchanges</h4>
+            <p class="text-textGray text-sm sm:text-base">
+              One of the many reasons you can shop with peace of mind.
+            </p>
           </div>
         </div>
 
         <div class="flex items-center gap-5 bg-white p-5 rounded-2xl shadow-[0_20px_40px_rgba(0,0,0,0.06)]">
-          <img src="icons/question.png" class="w-[50px]" />
+          <img src="icons/question.png" class="w-[45px] sm:w-[50px]" />
           <div>
-            <h4 class="font-bold text-lg">Contact Our Seller</h4>
-            <p class="text-textGray">They are here to help you. That's quite literally what we pay them for.</p>
+            <h4 class="font-bold text-base sm:text-lg">Contact Our Seller</h4>
+            <p class="text-textGray text-sm sm:text-base">
+              They are here to help you. That's quite literally what we pay them for.
+            </p>
           </div>
         </div>
 
       </div>
 
       <!-- Right -->
-      <div>
-        <img src="images/shopping.png" class="max-w-[500px]" />
+      <div class="w-full lg:w-1/2 flex justify-center">
+        <img src="images/shopping.png" class="w-full max-w-[450px] sm:max-w-[500px]" />
       </div>
 
     </section>
